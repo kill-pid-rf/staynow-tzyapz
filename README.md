@@ -11,6 +11,8 @@
 
 Для другого спринта почати з [підсумкової рецензії](docs/sprint2/review-sprint2.md) та [результатів аудиту](docs/sprint2/audit-results.md). Потім переглянути [реєстр дефектів](docs/sprint2/requirements-defects.md), [SRS 1.1](docs/sprint2/SRS-1.1.md) і [план тестування](docs/sprint2/test-plan.md).
 
+[План завершення другого спринта](docs/sprint2/completion-plan.md) містить організаційні кроки, а [текст подання](docs/sprint2/submission-note.md) — посилання для передання матеріалів викладачу.
+
 ## Команда і ролі С1–С2
 
 | Учасник | GitHub | Роль |
